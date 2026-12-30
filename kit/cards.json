@@ -1,0 +1,2467 @@
+{
+ "family": {
+  "name": "The Family",
+  "colour": "#c81c34",
+  "light": "#ff6858",
+  "cards": {
+   "soldier": {
+    "name": "Soldier",
+    "type": "unit",
+    "job": "guard",
+    "label": "Guard",
+    "stats": [
+     [
+      "at",
+      30
+     ],
+     [
+      "hp",
+      486
+     ],
+     [
+      "sp",
+      23
+     ],
+     [
+      "mv",
+      1
+     ]
+    ],
+    "text": "Absorbs damage on the front lines",
+    "role": "guard",
+    "likes": "water",
+    "pic": "soldier",
+    "x": -5
+   },
+   "inner-circle": {
+    "name": "Inner Circle",
+    "type": "unit",
+    "job": "heavy",
+    "label": "Heavy",
+    "stats": [
+     [
+      "at",
+      35
+     ],
+     [
+      "hp",
+      410
+     ],
+     [
+      "sp",
+      18
+     ],
+     [
+      "mv",
+      1
+     ]
+    ],
+    "text": "Hits up to three enemies at once",
+    "role": "heavy",
+    "likes": "open",
+    "pic": "inner-circle",
+    "x": -4
+   },
+   "associates": {
+    "name": "Associates",
+    "type": "unit",
+    "job": "swarm",
+    "label": "Swarm",
+    "stats": [
+     [
+      "at",
+      30
+     ],
+     [
+      "hp",
+      224
+     ],
+     [
+      "sp",
+      41
+     ],
+     [
+      "mv",
+      2
+     ]
+    ],
+    "text": "Gang up on one enemy",
+    "role": "swarm",
+    "likes": "packed",
+    "pic": "associates",
+    "x": -4
+   },
+   "consulente": {
+    "name": "Consulente",
+    "type": "unit",
+    "job": "support",
+    "label": "Support",
+    "stats": [
+     [
+      "at",
+      12
+     ],
+     [
+      "hp",
+      179
+     ],
+     [
+      "sp",
+      41
+     ],
+     [
+      "mv",
+      2
+     ]
+    ],
+    "text": "+25%{at} to neighbouring allies",
+    "role": "support",
+    "likes": "packed",
+    "pic": "consulente",
+    "x": -11
+   },
+   "promoter": {
+    "name": "Promoter",
+    "type": "unit",
+    "job": "ranged",
+    "label": "Ranged",
+    "stats": [
+     [
+      "at",
+      33
+     ],
+     [
+      "hp",
+      166
+     ],
+     [
+      "sp",
+      27
+     ],
+     [
+      "mv",
+      1
+     ],
+     [
+      "rg",
+      1
+     ]
+    ],
+    "text": "Close range fighter, takes the final hit",
+    "role": "ranged-short",
+    "likes": "open",
+    "pic": "promoter",
+    "x": -4
+   },
+   "back-kitchen": {
+    "name": "Back Kitchen",
+    "type": "bld",
+    "job": "lab",
+    "label": "Building",
+    "stats": [
+     [
+      "at",
+      "+2%"
+     ]
+    ],
+    "text": "+2%{at} a turn to allies in range",
+    "kind": "lab",
+    "icon": "lab",
+    "pic": "card-family-lab",
+    "w": 64,
+    "x": -2,
+    "y": 6
+   },
+   "cousins-place": {
+    "name": "Cousin’s Place",
+    "type": "bld",
+    "job": "safehouse",
+    "label": "Building",
+    "stats": [
+     [
+      "hp",
+      "+2%"
+     ]
+    ],
+    "text": "+2%{hp} a turn to allies in range",
+    "kind": "safehouse",
+    "icon": "safe",
+    "pic": "card-family-safehouse",
+    "w": 44,
+    "x": 5,
+    "y": 26,
+    "ns": 8.5
+   },
+   "storefront": {
+    "name": "Storefront",
+    "type": "bld",
+    "job": "garage",
+    "label": "Building",
+    "stats": [
+     [
+      "sp",
+      "+2%"
+     ]
+    ],
+    "text": "+2%{sp} a turn to allies in range",
+    "kind": "garage",
+    "icon": "garage",
+    "pic": "card-family-garage",
+    "w": 41,
+    "x": 6,
+    "y": 26
+   },
+   "protection-racket": {
+    "name": "Protection Racket",
+    "type": "enh",
+    "job": "dig",
+    "label": "Enhance",
+    "stats": [
+     [
+      "dig",
+      "+40%"
+     ]
+    ],
+    "text": "+{v}{at}{hp} each turn it stays put, up to +100%",
+    "icon": "up",
+    "pic": "protection-racket"
+   },
+   "reinforced": {
+    "name": "Reinforced",
+    "type": "enh",
+    "job": "hp",
+    "label": "Enhance",
+    "stats": [
+     [
+      "hp",
+      "x2"
+     ]
+    ],
+    "text": "x2{hp}",
+    "icon": "up",
+    "pic": "reinforced"
+   },
+   "muscle-in": {
+    "name": "Muscle In",
+    "type": "enh",
+    "job": "at",
+    "label": "Enhance",
+    "stats": [
+     [
+      "at",
+      "x2"
+     ]
+    ],
+    "text": "x2{at}",
+    "icon": "up",
+    "pic": "muscle-in"
+   },
+   "house-blend": {
+    "name": "House Blend",
+    "type": "enh",
+    "job": "sp",
+    "label": "Enhance",
+    "stats": [
+     [
+      "sp",
+      "+60%"
+     ]
+    ],
+    "text": "+{v}{sp}",
+    "icon": "up",
+    "pic": "pure"
+   },
+   "social-club": {
+    "name": "Social Club",
+    "type": "rare",
+    "job": "rare",
+    "label": "Rare",
+    "stats": [
+     [
+      "hp",
+      "+10%"
+     ],
+     [
+      "at",
+      "+10%"
+     ]
+    ],
+    "text": "+10%{at}{hp} per building level",
+    "pic": "social-club",
+    "per": [
+     "ic-level",
+     "1"
+    ]
+   },
+   "laundromat": {
+    "name": "Laundromat",
+    "type": "rare",
+    "job": "rare",
+    "label": "Rare",
+    "stats": [
+     [
+      "link",
+      "x3"
+     ]
+    ],
+    "text": "Building effects apply x3",
+    "pic": "laundromat"
+   },
+   "hq": {
+    "name": "HQ",
+    "type": "hq",
+    "job": "hq",
+    "label": "Your base",
+    "stats": [
+     [
+      "hp",
+      1200
+     ],
+     [
+      "at",
+      70
+     ]
+    ],
+    "text": "Protect at all costs",
+    "icon": "hood",
+    "pic": "card-family-hq",
+    "w": 65,
+    "x": -2,
+    "y": 6
+   }
+  }
+ },
+ "cartel": {
+  "name": "Santos-16",
+  "colour": "#1aaaa4",
+  "light": "#84f4e2",
+  "cards": {
+   "night-runner": {
+    "name": "Night Runner",
+    "type": "unit",
+    "job": "runner",
+    "label": "Runner",
+    "stats": [
+     [
+      "at",
+      20
+     ],
+     [
+      "hp",
+      89
+     ],
+     [
+      "sp",
+      77
+     ],
+     [
+      "mv",
+      3
+     ]
+    ],
+    "text": "Slows the first enemy found",
+    "role": "runner",
+    "likes": "road",
+    "pic": "night-runner",
+    "x": -4
+   },
+   "halcones": {
+    "name": "Halcones",
+    "type": "unit",
+    "job": "off-road",
+    "label": "Off-road",
+    "stats": [
+     [
+      "at",
+      32
+     ],
+     [
+      "hp",
+      138
+     ],
+     [
+      "sp",
+      66
+     ],
+     [
+      "mv",
+      2
+     ]
+    ],
+    "text": "Quickly hits the enemy back line",
+    "role": "off-road",
+    "likes": "park",
+    "pic": "halcones",
+    "x": -4
+   },
+   "operadores": {
+    "name": "Operadores",
+    "type": "unit",
+    "job": "swarm",
+    "label": "Swarm",
+    "stats": [
+     [
+      "at",
+      30
+     ],
+     [
+      "hp",
+      142
+     ],
+     [
+      "sp",
+      50
+     ],
+     [
+      "mv",
+      2
+     ]
+    ],
+    "text": "Targets individual enemies",
+    "role": "swarm",
+    "likes": "packed",
+    "pic": "operadores",
+    "x": -1
+   },
+   "sicarios": {
+    "name": "Sicarios",
+    "type": "unit",
+    "job": "heavy",
+    "label": "Heavy",
+    "stats": [
+     [
+      "at",
+      35
+     ],
+     [
+      "hp",
+      259
+     ],
+     [
+      "sp",
+      22
+     ],
+     [
+      "mv",
+      1
+     ]
+    ],
+    "text": "Hits up to three enemies at once",
+    "role": "heavy",
+    "likes": "open",
+    "pic": "sicarios",
+    "x": -4
+   },
+   "comandantes": {
+    "name": "Comandantes",
+    "type": "unit",
+    "job": "support",
+    "label": "Support",
+    "stats": [
+     [
+      "at",
+      12
+     ],
+     [
+      "hp",
+      113
+     ],
+     [
+      "sp",
+      50
+     ],
+     [
+      "mv",
+      2
+     ]
+    ],
+    "text": "+25%{at} to neighbouring allies",
+    "role": "support",
+    "likes": "packed",
+    "pic": "lugartenientes",
+    "x": -11
+   },
+   "lookouts": {
+    "name": "Lookouts",
+    "type": "unit",
+    "job": "ranged",
+    "label": "Ranged",
+    "stats": [
+     [
+      "at",
+      25
+     ],
+     [
+      "hp",
+      105
+     ],
+     [
+      "sp",
+      33
+     ],
+     [
+      "mv",
+      1
+     ],
+     [
+      "rg",
+      2
+     ]
+    ],
+    "text": "Takes the final hit",
+    "role": "ranged-long",
+    "likes": "open",
+    "pic": "lookouts",
+    "x": -6
+   },
+   "warehouse-lab": {
+    "name": "Warehouse Lab",
+    "type": "bld",
+    "job": "lab",
+    "label": "Building",
+    "stats": [
+     [
+      "at",
+      "+2%"
+     ]
+    ],
+    "text": "+2%{at} a turn to allies in range",
+    "kind": "lab",
+    "icon": "lab",
+    "pic": "card-cartel-lab",
+    "w": 66,
+    "x": -3,
+    "y": 4,
+    "ns": 8.5
+   },
+   "drop-house": {
+    "name": "Drop House",
+    "type": "bld",
+    "job": "safehouse",
+    "label": "Building",
+    "stats": [
+     [
+      "hp",
+      "+2%"
+     ]
+    ],
+    "text": "+2%{hp} a turn to allies in range",
+    "kind": "safehouse",
+    "icon": "safe",
+    "pic": "card-cartel-safehouse",
+    "w": 50,
+    "x": 2,
+    "y": 20
+   },
+   "plaza": {
+    "name": "Plaza",
+    "type": "bld",
+    "job": "garage",
+    "label": "Building",
+    "stats": [
+     [
+      "sp",
+      "+2%"
+     ]
+    ],
+    "text": "+2%{sp} a turn to allies in range",
+    "kind": "garage",
+    "icon": "garage",
+    "pic": "card-cartel-garage",
+    "w": 42,
+    "x": 6,
+    "y": 26
+   },
+   "express": {
+    "name": "Express",
+    "type": "enh",
+    "job": "sp",
+    "label": "Enhance",
+    "stats": [
+     [
+      "sp",
+      "+60%"
+     ]
+    ],
+    "text": "+{v}{sp}",
+    "icon": "up",
+    "pic": "express"
+   },
+   "quick-strike": {
+    "name": "Quick Strike",
+    "type": "enh",
+    "job": "at",
+    "label": "Enhance",
+    "stats": [
+     [
+      "at",
+      "x2"
+     ]
+    ],
+    "text": "x2{at}",
+    "icon": "up",
+    "pic": "ambush"
+   },
+   "bulk": {
+    "name": "Bulk",
+    "type": "enh",
+    "job": "hp",
+    "label": "Enhance",
+    "stats": [
+     [
+      "hp",
+      "x2"
+     ]
+    ],
+    "text": "x2{hp}",
+    "icon": "up",
+    "pic": "bulk"
+   },
+   "radios": {
+    "name": "Radios",
+    "type": "enh",
+    "job": "rg",
+    "label": "Enhance",
+    "stats": [
+     [
+      "rg",
+      "+1"
+     ]
+    ],
+    "text": "+{v}{rg}",
+    "icon": "up",
+    "pic": "burner-phones"
+   },
+   "jefe-de-zona": {
+    "name": "Jefe de Zona",
+    "type": "rare",
+    "job": "rare",
+    "label": "Rare",
+    "stats": [
+     [
+      "hp",
+      "+5%"
+     ],
+     [
+      "at",
+      "+5%"
+     ]
+    ],
+    "text": "+5%{at}{hp} per hood owned",
+    "pic": "expand",
+    "per": [
+     "hood",
+     "1"
+    ]
+   },
+   "takeover": {
+    "name": "Takeover",
+    "type": "rare",
+    "job": "rare",
+    "label": "Rare",
+    "stats": [
+     [
+      "hp",
+      "x1.25"
+     ],
+     [
+      "at",
+      "x1.25"
+     ]
+    ],
+    "text": "x1.25{at}{hp} per battle won",
+    "pic": "takeover",
+    "per": [
+     "ic-win",
+     "1"
+    ]
+   },
+   "hq": {
+    "name": "HQ",
+    "type": "hq",
+    "job": "hq",
+    "label": "Your base",
+    "stats": [
+     [
+      "hp",
+      1200
+     ],
+     [
+      "at",
+      70
+     ]
+    ],
+    "text": "Protect at all costs",
+    "icon": "hood",
+    "pic": "card-cartel-hq",
+    "w": 65,
+    "x": -2,
+    "y": 4
+   }
+  }
+ },
+ "bikers": {
+  "name": "The Guardians",
+  "colour": "#e87a26",
+  "light": "#ffb35c",
+  "cards": {
+   "riders": {
+    "name": "Riders",
+    "type": "unit",
+    "job": "runner",
+    "label": "Runner",
+    "stats": [
+     [
+      "at",
+      18
+     ],
+     [
+      "hp",
+      101
+     ],
+     [
+      "sp",
+      81
+     ],
+     [
+      "mv",
+      3
+     ]
+    ],
+    "text": "Slows the first enemy found",
+    "role": "runner",
+    "likes": "road",
+    "pic": "fig-riders",
+    "x": -3
+   },
+   "brotherhood": {
+    "name": "Brotherhood",
+    "type": "unit",
+    "job": "guard",
+    "label": "Guard",
+    "stats": [
+     [
+      "at",
+      28
+     ],
+     [
+      "hp",
+      350
+     ],
+     [
+      "sp",
+      29
+     ],
+     [
+      "mv",
+      1
+     ]
+    ],
+    "text": "Absorbs damage on the front lines",
+    "role": "guard",
+    "likes": "water",
+    "pic": "fig-brotherhood",
+    "x": -5
+   },
+   "pack-leader": {
+    "name": "Pack Leader",
+    "type": "unit",
+    "job": "heavy",
+    "label": "Heavy",
+    "stats": [
+     [
+      "at",
+      33
+     ],
+     [
+      "hp",
+      294
+     ],
+     [
+      "sp",
+      23
+     ],
+     [
+      "mv",
+      1
+     ]
+    ],
+    "text": "Hits up to three enemies at once",
+    "role": "heavy",
+    "likes": "open",
+    "pic": "fig-road-captain",
+    "x": -4
+   },
+   "show-of-numbers": {
+    "name": "Show of Numbers",
+    "type": "unit",
+    "job": "swarm",
+    "label": "Swarm",
+    "stats": [
+     [
+      "at",
+      28
+     ],
+     [
+      "hp",
+      161
+     ],
+     [
+      "sp",
+      52
+     ],
+     [
+      "mv",
+      2
+     ]
+    ],
+    "text": "Gangs up on one enemy",
+    "role": "swarm",
+    "likes": "packed",
+    "pic": "fig-show-of-numbers",
+    "x": -4
+   },
+   "mother-chapter": {
+    "name": "Mother Chapter",
+    "type": "unit",
+    "job": "support",
+    "label": "Support",
+    "stats": [
+     [
+      "at",
+      12
+     ],
+     [
+      "hp",
+      129
+     ],
+     [
+      "sp",
+      52
+     ],
+     [
+      "mv",
+      2
+     ]
+    ],
+    "text": "+25%{at} to neighbouring allies",
+    "role": "support",
+    "likes": "packed",
+    "pic": "fig-mother-chapter",
+    "x": -9
+   },
+   "workshop-lab": {
+    "name": "Workshop Lab",
+    "type": "bld",
+    "job": "lab",
+    "label": "Building",
+    "stats": [
+     [
+      "at",
+      "+2%"
+     ]
+    ],
+    "text": "+2%{at} a turn to allies in range",
+    "kind": "lab",
+    "icon": "lab",
+    "pic": "card-bikers-lab",
+    "w": 67,
+    "x": -4,
+    "y": 5
+   },
+   "clubhouse": {
+    "name": "Clubhouse",
+    "type": "bld",
+    "job": "safehouse",
+    "label": "Building",
+    "stats": [
+     [
+      "hp",
+      "+2%"
+     ]
+    ],
+    "text": "+2%{hp} a turn to allies in range",
+    "kind": "safehouse",
+    "icon": "safe",
+    "pic": "card-bikers-safehouse",
+    "w": 44,
+    "x": 5,
+    "y": 25
+   },
+   "truck-stop": {
+    "name": "Truck Stop",
+    "type": "bld",
+    "job": "garage",
+    "label": "Building",
+    "stats": [
+     [
+      "sp",
+      "+2%"
+     ]
+    ],
+    "text": "+2%{sp} a turn to allies in range",
+    "kind": "garage",
+    "icon": "garage",
+    "pic": "card-bikers-garage",
+    "w": 41,
+    "x": 6,
+    "y": 28
+   },
+   "lake-weekend": {
+    "name": "Lake Weekend",
+    "type": "enh",
+    "job": "dig",
+    "label": "Enhance",
+    "stats": [
+     [
+      "dig",
+      "+40%"
+     ]
+    ],
+    "text": "+{v}{at}{hp} each turn it stays put, up to +100%",
+    "icon": "up",
+    "pic": "lake-weekend"
+   },
+   "tune-up": {
+    "name": "Tune-Up",
+    "type": "enh",
+    "job": "sp",
+    "label": "Enhance",
+    "stats": [
+     [
+      "sp",
+      "+60%"
+     ]
+    ],
+    "text": "+{v}{sp}",
+    "icon": "up",
+    "pic": "tune-up"
+   },
+   "joyride": {
+    "name": "Joyride",
+    "type": "enh",
+    "job": "at",
+    "label": "Enhance",
+    "stats": [
+     [
+      "at",
+      "x2"
+     ]
+    ],
+    "text": "x2{at}",
+    "icon": "up",
+    "pic": "loud-pipes"
+   },
+   "patched-in": {
+    "name": "Patched In",
+    "type": "enh",
+    "job": "hp",
+    "label": "Enhance",
+    "stats": [
+     [
+      "hp",
+      "x2"
+     ]
+    ],
+    "text": "x2{hp}",
+    "icon": "up",
+    "pic": "patched-in"
+   },
+   "open-road": {
+    "name": "Open Road",
+    "type": "rare",
+    "job": "rare",
+    "label": "Rare",
+    "stats": [
+     [
+      "hp",
+      "+1%"
+     ],
+     [
+      "at",
+      "+1%"
+     ]
+    ],
+    "text": "{sp} effects also increase {at}{hp}",
+    "pic": "open-road",
+    "per": [
+     "sp",
+     "1%"
+    ]
+   },
+   "ride-out": {
+    "name": "Ride Out",
+    "type": "rare",
+    "job": "rare",
+    "label": "Rare",
+    "stats": [
+     [
+      "at",
+      "x3"
+     ]
+    ],
+    "text": "x3 damage on first hit",
+    "pic": "ride-out",
+    "per": [
+     "ic-first",
+     "1"
+    ]
+   },
+   "hq": {
+    "name": "HQ",
+    "type": "hq",
+    "job": "hq",
+    "label": "Your base",
+    "stats": [
+     [
+      "hp",
+      1200
+     ],
+     [
+      "at",
+      70
+     ]
+    ],
+    "text": "Protect at all costs",
+    "icon": "hood",
+    "pic": "card-bikers-hq",
+    "w": 65,
+    "x": -2,
+    "y": 9
+   }
+  }
+ },
+ "roadmen": {
+  "name": "M25",
+  "colour": "#84c43e",
+  "light": "#bdea68",
+  "cards": {
+   "ped-drop": {
+    "name": "Ped Drop",
+    "type": "unit",
+    "job": "runner",
+    "label": "Runner",
+    "stats": [
+     [
+      "at",
+      18
+     ],
+     [
+      "hp",
+      62
+     ],
+     [
+      "sp",
+      84
+     ],
+     [
+      "mv",
+      3
+     ]
+    ],
+    "text": "Slows the first enemy found",
+    "role": "runner",
+    "likes": "road",
+    "pic": "fig-ped-drop",
+    "x": -3
+   },
+   "ygs": {
+    "name": "YGs",
+    "type": "unit",
+    "job": "off-road",
+    "label": "Off-road",
+    "stats": [
+     [
+      "at",
+      30
+     ],
+     [
+      "hp",
+      95
+     ],
+     [
+      "sp",
+      72
+     ],
+     [
+      "mv",
+      2
+     ]
+    ],
+    "text": "Quickly hits the enemy back line",
+    "role": "off-road",
+    "likes": "park",
+    "pic": "fig-youngers",
+    "x": -3
+   },
+   "olders": {
+    "name": "Olders",
+    "type": "unit",
+    "job": "heavy",
+    "label": "Heavy",
+    "stats": [
+     [
+      "at",
+      33
+     ],
+     [
+      "hp",
+      179
+     ],
+     [
+      "sp",
+      24
+     ],
+     [
+      "mv",
+      1
+     ]
+    ],
+    "text": "Hits up to three enemies at once",
+    "role": "heavy",
+    "likes": "open",
+    "pic": "fig-olders",
+    "x": -4
+   },
+   "roadmen": {
+    "name": "Roadmen",
+    "type": "unit",
+    "job": "swarm",
+    "label": "Swarm",
+    "stats": [
+     [
+      "at",
+      28
+     ],
+     [
+      "hp",
+      98
+     ],
+     [
+      "sp",
+      54
+     ],
+     [
+      "mv",
+      2
+     ]
+    ],
+    "text": "Gangs up on one enemy",
+    "role": "swarm",
+    "likes": "packed",
+    "pic": "fig-trap-line",
+    "x": -4
+   },
+   "whole-crew": {
+    "name": "Whole Crew",
+    "type": "unit",
+    "job": "support",
+    "label": "Support",
+    "stats": [
+     [
+      "at",
+      12
+     ],
+     [
+      "hp",
+      78
+     ],
+     [
+      "sp",
+      54
+     ],
+     [
+      "mv",
+      2
+     ]
+    ],
+    "text": "+25%{at} to neighbouring allies",
+    "role": "support",
+    "likes": "packed",
+    "pic": "fig-roll-deep",
+    "x": -2
+   },
+   "tower-block-lab": {
+    "name": "Tower Block Lab",
+    "type": "bld",
+    "job": "lab",
+    "label": "Building",
+    "stats": [
+     [
+      "at",
+      "+2%"
+     ]
+    ],
+    "text": "+2%{at} a turn to allies in range",
+    "kind": "lab",
+    "icon": "lab",
+    "pic": "card-roadmen-lab",
+    "w": 64,
+    "x": -2,
+    "y": 8
+   },
+   "bando": {
+    "name": "Bando",
+    "type": "bld",
+    "job": "safehouse",
+    "label": "Building",
+    "stats": [
+     [
+      "hp",
+      "+2%"
+     ]
+    ],
+    "text": "+2%{hp} a turn to allies in range",
+    "kind": "safehouse",
+    "icon": "safe",
+    "pic": "card-roadmen-safehouse",
+    "w": 46,
+    "x": 4,
+    "y": 24
+   },
+   "bossmans-shop": {
+    "name": "Bossman’s Shop",
+    "type": "bld",
+    "job": "garage",
+    "label": "Building",
+    "stats": [
+     [
+      "sp",
+      "+2%"
+     ]
+    ],
+    "text": "+2%{sp} a turn to allies in range",
+    "kind": "garage",
+    "icon": "garage",
+    "pic": "card-roadmen-garage",
+    "w": 41,
+    "x": 6,
+    "y": 26
+   },
+   "on-the-block": {
+    "name": "On The Block",
+    "type": "enh",
+    "job": "dig",
+    "label": "Enhance",
+    "stats": [
+     [
+      "dig",
+      "+40%"
+     ]
+    ],
+    "text": "+{v}{at}{hp} each turn it stays put, up to +100%",
+    "icon": "up",
+    "pic": "postcode-pride"
+   },
+   "e-bikes": {
+    "name": "E-Bikes",
+    "type": "enh",
+    "job": "sp",
+    "label": "Enhance",
+    "stats": [
+     [
+      "sp",
+      "+60%"
+     ]
+    ],
+    "text": "+{v}{sp}",
+    "icon": "up",
+    "pic": "e-bikes"
+   },
+   "bag-it": {
+    "name": "Bag It",
+    "type": "enh",
+    "job": "at",
+    "label": "Enhance",
+    "stats": [
+     [
+      "at",
+      "x2"
+     ]
+    ],
+    "text": "x2{at}",
+    "icon": "up",
+    "pic": "ride-through"
+   },
+   "ballies": {
+    "name": "Ballies",
+    "type": "enh",
+    "job": "hp",
+    "label": "Enhance",
+    "stats": [
+     [
+      "hp",
+      "x2"
+     ]
+    ],
+    "text": "x2{hp}",
+    "icon": "up",
+    "pic": "balaclavas"
+   },
+   "quick-flip": {
+    "name": "Quick Flip",
+    "type": "rare",
+    "job": "rare",
+    "label": "Rare",
+    "stats": [
+     [
+      "hp",
+      "+10%"
+     ],
+     [
+      "at",
+      "+10%"
+     ]
+    ],
+    "text": "+10%{at}{hp} per move",
+    "pic": "quick-flip",
+    "per": [
+     "mv",
+     "1"
+    ]
+   },
+   "ghost": {
+    "name": "Ghost",
+    "type": "rare",
+    "job": "rare",
+    "label": "Rare",
+    "stats": [
+     [
+      "hp",
+      "x2"
+     ],
+     [
+      "at",
+      "x2"
+     ]
+    ],
+    "text": "x2{at}{hp} while fighting alone",
+    "pic": "go-ghost",
+    "per": [
+     "ic-fighter",
+     "1"
+    ]
+   },
+   "hq": {
+    "name": "HQ",
+    "type": "hq",
+    "job": "hq",
+    "label": "Your base",
+    "stats": [
+     [
+      "hp",
+      1200
+     ],
+     [
+      "at",
+      70
+     ]
+    ],
+    "text": "Protect at all costs",
+    "icon": "hood",
+    "pic": "card-roadmen-hq",
+    "w": 65,
+    "x": -2,
+    "y": 1
+   }
+  }
+ },
+ "set": {
+  "name": "The Set",
+  "colour": "#8a4fd0",
+  "light": "#c3a2ff",
+  "cards": {
+   "day-ones": {
+    "name": "Day Ones",
+    "type": "unit",
+    "job": "runner",
+    "label": "Runner",
+    "stats": [
+     [
+      "at",
+      18
+     ],
+     [
+      "hp",
+      107
+     ],
+     [
+      "sp",
+      70
+     ],
+     [
+      "mv",
+      3
+     ]
+    ],
+    "text": "Slows the first enemy found",
+    "role": "runner",
+    "likes": "road",
+    "pic": "fig-day-ones",
+    "x": -4
+   },
+   "hold-the-block": {
+    "name": "Hold the Block",
+    "type": "unit",
+    "job": "guard",
+    "label": "Guard",
+    "stats": [
+     [
+      "at",
+      28
+     ],
+     [
+      "hp",
+      369
+     ],
+     [
+      "sp",
+      25
+     ],
+     [
+      "mv",
+      1
+     ]
+    ],
+    "text": "Absorbs damage on the front lines",
+    "role": "guard",
+    "likes": "water",
+    "pic": "fig-hold-the-block",
+    "x": -4,
+    "ns": 8.5
+   },
+   "heavy-hitters": {
+    "name": "Heavy Hitters",
+    "type": "unit",
+    "job": "heavy",
+    "label": "Heavy",
+    "stats": [
+     [
+      "at",
+      32
+     ],
+     [
+      "hp",
+      310
+     ],
+     [
+      "sp",
+      20
+     ],
+     [
+      "mv",
+      1
+     ]
+    ],
+    "text": "Hits up to three enemies at once",
+    "role": "heavy",
+    "likes": "open",
+    "pic": "fig-shooters",
+    "x": -4
+   },
+   "corner-crew": {
+    "name": "Corner Crew",
+    "type": "unit",
+    "job": "swarm",
+    "label": "Swarm",
+    "stats": [
+     [
+      "at",
+      28
+     ],
+     [
+      "hp",
+      170
+     ],
+     [
+      "sp",
+      45
+     ],
+     [
+      "mv",
+      2
+     ]
+    ],
+    "text": "Gangs up on one enemy",
+    "role": "swarm",
+    "likes": "packed",
+    "pic": "fig-corner-crew",
+    "x": -4
+   },
+   "fresh-faces": {
+    "name": "Fresh Faces",
+    "type": "unit",
+    "job": "support",
+    "label": "Support",
+    "stats": [
+     [
+      "at",
+      11
+     ],
+     [
+      "hp",
+      136
+     ],
+     [
+      "sp",
+      45
+     ],
+     [
+      "mv",
+      2
+     ]
+    ],
+    "text": "+25%{at} to neighbouring allies",
+    "role": "support",
+    "likes": "packed",
+    "pic": "fig-fresh-faces",
+    "x": -4
+   },
+   "hype": {
+    "name": "Hype",
+    "type": "unit",
+    "job": "ranged",
+    "label": "Ranged",
+    "stats": [
+     [
+      "at",
+      30
+     ],
+     [
+      "hp",
+      126
+     ],
+     [
+      "sp",
+      30
+     ],
+     [
+      "mv",
+      1
+     ],
+     [
+      "rg",
+      1
+     ]
+    ],
+    "text": "Close range fighter, takes the final hit",
+    "role": "ranged-short",
+    "likes": "open",
+    "pic": "fig-hype",
+    "x": -4
+   },
+   "night-kitchen": {
+    "name": "Night Kitchen",
+    "type": "bld",
+    "job": "lab",
+    "label": "Building",
+    "stats": [
+     [
+      "at",
+      "+2%"
+     ]
+    ],
+    "text": "+2%{at} a turn to allies in range",
+    "kind": "lab",
+    "icon": "lab",
+    "pic": "card-set-lab",
+    "w": 64,
+    "x": -2,
+    "y": 6
+   },
+   "safe-house": {
+    "name": "Safe House",
+    "type": "bld",
+    "job": "safehouse",
+    "label": "Building",
+    "stats": [
+     [
+      "hp",
+      "+2%"
+     ]
+    ],
+    "text": "+2%{hp} a turn to allies in range",
+    "kind": "safehouse",
+    "icon": "safe",
+    "pic": "card-set-safehouse",
+    "w": 46,
+    "x": 4,
+    "y": 22
+   },
+   "stock-room": {
+    "name": "Stock Room",
+    "type": "bld",
+    "job": "garage",
+    "label": "Building",
+    "stats": [
+     [
+      "sp",
+      "+2%"
+     ]
+    ],
+    "text": "+2%{sp} a turn to allies in range",
+    "kind": "garage",
+    "icon": "garage",
+    "pic": "card-set-garage",
+    "w": 42,
+    "x": 6,
+    "y": 26
+   },
+   "fast-feet": {
+    "name": "Fast Feet",
+    "type": "enh",
+    "job": "sp",
+    "label": "Enhance",
+    "stats": [
+     [
+      "sp",
+      "+60%"
+     ]
+    ],
+    "text": "+{v}{sp}",
+    "icon": "up",
+    "pic": "fast-feet"
+   },
+   "full-steam": {
+    "name": "Full Steam",
+    "type": "enh",
+    "job": "at",
+    "label": "Enhance",
+    "stats": [
+     [
+      "at",
+      "x2"
+     ]
+    ],
+    "text": "x2{at}",
+    "icon": "up",
+    "pic": "pressure-cooker"
+   },
+   "ready": {
+    "name": "Ready",
+    "type": "enh",
+    "job": "hp",
+    "label": "Enhance",
+    "stats": [
+     [
+      "hp",
+      "x2"
+     ]
+    ],
+    "text": "x2{hp}",
+    "icon": "up",
+    "pic": "strapped"
+   },
+   "eyes-out": {
+    "name": "Eyes Out",
+    "type": "enh",
+    "job": "rg",
+    "label": "Enhance",
+    "stats": [
+     [
+      "rg",
+      "+1"
+     ]
+    ],
+    "text": "+{v}{rg}",
+    "icon": "up",
+    "pic": "eyes-out"
+   },
+   "come-up": {
+    "name": "Come Up",
+    "type": "rare",
+    "job": "rare",
+    "label": "Rare",
+    "stats": [
+     [
+      "hp",
+      "+6%"
+     ],
+     [
+      "at",
+      "+6%"
+     ]
+    ],
+    "text": "+6%{at}{hp} per allied fighter",
+    "pic": "come-up",
+    "per": [
+     "ic-fighter",
+     "1"
+    ]
+   },
+   "rep": {
+    "name": "Rep",
+    "type": "rare",
+    "job": "rare",
+    "label": "Rare",
+    "stats": [
+     [
+      "hp",
+      "+20%"
+     ],
+     [
+      "at",
+      "+20%"
+     ]
+    ],
+    "text": "+20%{at}{hp} to every ally in battle",
+    "pic": "rep",
+    "per": [
+     "ic-crew",
+     ""
+    ]
+   },
+   "hq": {
+    "name": "HQ",
+    "type": "hq",
+    "job": "hq",
+    "label": "Your base",
+    "stats": [
+     [
+      "hp",
+      1200
+     ],
+     [
+      "at",
+      70
+     ]
+    ],
+    "text": "Protect at all costs",
+    "icon": "hood",
+    "pic": "card-set-hq",
+    "w": 65,
+    "x": -2,
+    "y": 3
+   }
+  }
+ },
+ "prairies": {
+  "name": "Off-Grid",
+  "colour": "#e8c834",
+  "light": "#ffe27a",
+  "cards": {
+   "hands": {
+    "name": "Hands",
+    "type": "unit",
+    "job": "off-road",
+    "label": "Off-road",
+    "stats": [
+     [
+      "at",
+      34
+     ],
+     [
+      "hp",
+      192
+     ],
+     [
+      "sp",
+      55
+     ],
+     [
+      "mv",
+      2
+     ]
+    ],
+    "text": "Quickly hits the enemy back line",
+    "role": "off-road",
+    "likes": "park",
+    "pic": "fig-farmhands",
+    "x": -4
+   },
+   "neighbours": {
+    "name": "Neighbours",
+    "type": "unit",
+    "job": "guard",
+    "label": "Guard",
+    "stats": [
+     [
+      "at",
+      32
+     ],
+     [
+      "hp",
+      429
+     ],
+     [
+      "sp",
+      23
+     ],
+     [
+      "mv",
+      1
+     ]
+    ],
+    "text": "Absorbs damage on the front lines",
+    "role": "guard",
+    "likes": "water",
+    "pic": "fig-good-neighbours",
+    "x": -5
+   },
+   "tractor-pull": {
+    "name": "Tractor Pull",
+    "type": "unit",
+    "job": "heavy",
+    "label": "Heavy",
+    "stats": [
+     [
+      "at",
+      37
+     ],
+     [
+      "hp",
+      362
+     ],
+     [
+      "sp",
+      18
+     ],
+     [
+      "mv",
+      1
+     ]
+    ],
+    "text": "Hits up to three enemies at once",
+    "role": "heavy",
+    "likes": "open",
+    "pic": "fig-tractor-pull",
+    "x": -4
+   },
+   "barn-raising": {
+    "name": "Barn Raising",
+    "type": "unit",
+    "job": "support",
+    "label": "Support",
+    "stats": [
+     [
+      "at",
+      13
+     ],
+     [
+      "hp",
+      158
+     ],
+     [
+      "sp",
+      41
+     ],
+     [
+      "mv",
+      2
+     ]
+    ],
+    "text": "+25%{at} to neighbouring allies",
+    "role": "support",
+    "likes": "packed",
+    "pic": "fig-barn-raising",
+    "x": -4
+   },
+   "fence-dispute": {
+    "name": "Fence Dispute",
+    "type": "unit",
+    "job": "ranged",
+    "label": "Ranged",
+    "stats": [
+     [
+      "at",
+      35
+     ],
+     [
+      "hp",
+      147
+     ],
+     [
+      "sp",
+      28
+     ],
+     [
+      "mv",
+      1
+     ],
+     [
+      "rg",
+      1
+     ]
+    ],
+    "text": "Close range fighter, takes the final hit",
+    "role": "ranged-short",
+    "likes": "open",
+    "pic": "fig-fence-dispute",
+    "x": -6
+   },
+   "country-mile": {
+    "name": "Country Mile",
+    "type": "unit",
+    "job": "ranged",
+    "label": "Ranged",
+    "stats": [
+     [
+      "at",
+      26
+     ],
+     [
+      "hp",
+      147
+     ],
+     [
+      "sp",
+      28
+     ],
+     [
+      "mv",
+      1
+     ],
+     [
+      "rg",
+      2
+     ]
+    ],
+    "text": "Takes the final hit",
+    "role": "ranged-long",
+    "likes": "open",
+    "pic": "fig-country-mile",
+    "x": -4
+   },
+   "machine-shed": {
+    "name": "Machine Shed",
+    "type": "bld",
+    "job": "lab",
+    "label": "Building",
+    "stats": [
+     [
+      "at",
+      "+2%"
+     ]
+    ],
+    "text": "+2%{at} a turn to allies in range",
+    "kind": "lab",
+    "icon": "lab",
+    "pic": "card-prairies-lab",
+    "w": 65,
+    "x": -2,
+    "y": 5
+   },
+   "root-cellar": {
+    "name": "Root Cellar",
+    "type": "bld",
+    "job": "safehouse",
+    "label": "Building",
+    "stats": [
+     [
+      "hp",
+      "+2%"
+     ]
+    ],
+    "text": "+2%{hp} a turn to allies in range",
+    "kind": "safehouse",
+    "icon": "safe",
+    "pic": "card-prairies-safehouse",
+    "w": 38,
+    "x": 8,
+    "y": 35
+   },
+   "old-barn": {
+    "name": "Old Barn",
+    "type": "bld",
+    "job": "garage",
+    "label": "Building",
+    "stats": [
+     [
+      "sp",
+      "+2%"
+     ]
+    ],
+    "text": "+2%{sp} a turn to allies in range",
+    "kind": "garage",
+    "icon": "garage",
+    "pic": "card-prairies-garage",
+    "w": 42,
+    "x": 6,
+    "y": 26
+   },
+   "windbreak": {
+    "name": "Windbreak",
+    "type": "enh",
+    "job": "dig",
+    "label": "Enhance",
+    "stats": [
+     [
+      "dig",
+      "+40%"
+     ]
+    ],
+    "text": "+{v}{at}{hp} each turn it stays put, up to +100%",
+    "icon": "up",
+    "pic": "windbreak"
+   },
+   "back-roads": {
+    "name": "Back Roads",
+    "type": "enh",
+    "job": "sp",
+    "label": "Enhance",
+    "stats": [
+     [
+      "sp",
+      "+60%"
+     ]
+    ],
+    "text": "+{v}{sp}",
+    "icon": "up",
+    "pic": "back-roads"
+   },
+   "harvest": {
+    "name": "Harvest",
+    "type": "enh",
+    "job": "at",
+    "label": "Enhance",
+    "stats": [
+     [
+      "at",
+      "x2"
+     ]
+    ],
+    "text": "x2{at}",
+    "icon": "up",
+    "pic": "harvest"
+   },
+   "good-soil": {
+    "name": "Good Soil",
+    "type": "enh",
+    "job": "hp",
+    "label": "Enhance",
+    "stats": [
+     [
+      "hp",
+      "x2"
+     ]
+    ],
+    "text": "x2{hp}",
+    "icon": "up",
+    "pic": "good-soil"
+   },
+   "good-season": {
+    "name": "Good Season",
+    "type": "rare",
+    "job": "rare",
+    "label": "Rare",
+    "stats": [
+     [
+      "hp",
+      "+8%"
+     ],
+     [
+      "at",
+      "+8%"
+     ]
+    ],
+    "text": "+8%{at}{hp} per fighter in a park",
+    "pic": "good-season",
+    "per": [
+     "park",
+     "1"
+    ]
+   },
+   "quiet-life": {
+    "name": "Quiet Life",
+    "type": "rare",
+    "job": "rare",
+    "label": "Rare",
+    "stats": [
+     [
+      "hp",
+      "+25%"
+     ],
+     [
+      "at",
+      "+25%"
+     ]
+    ],
+    "text": "+25%{at}{hp} each turn until moved",
+    "pic": "quiet-life",
+    "per": [
+     "turn",
+     "1"
+    ]
+   },
+   "hq": {
+    "name": "HQ",
+    "type": "hq",
+    "job": "hq",
+    "label": "Your base",
+    "stats": [
+     [
+      "hp",
+      1200
+     ],
+     [
+      "at",
+      70
+     ]
+    ],
+    "text": "Protect at all costs",
+    "icon": "hood",
+    "pic": "card-prairies-hq",
+    "w": 65,
+    "x": -2,
+    "y": 6
+   }
+  }
+ },
+ "syndicate": {
+  "name": "The Syndicate",
+  "colour": "#b0bcd0",
+  "light": "#eef3fa",
+  "cards": {
+   "private-security": {
+    "name": "Private Security",
+    "type": "unit",
+    "job": "guard",
+    "label": "Guard",
+    "stats": [
+     [
+      "at",
+      24
+     ],
+     [
+      "hp",
+      312
+     ],
+     [
+      "sp",
+      25
+     ],
+     [
+      "mv",
+      1
+     ]
+    ],
+    "text": "Absorbs damage on the front lines",
+    "role": "guard",
+    "likes": "water",
+    "pic": "fig-private-security",
+    "x": -5
+   },
+   "hostile-takeover": {
+    "name": "Hostile Takeover",
+    "type": "unit",
+    "job": "heavy",
+    "label": "Heavy",
+    "stats": [
+     [
+      "at",
+      28
+     ],
+     [
+      "hp",
+      262
+     ],
+     [
+      "sp",
+      20
+     ],
+     [
+      "mv",
+      1
+     ]
+    ],
+    "text": "Hits up to three enemies at once",
+    "role": "heavy",
+    "likes": "open",
+    "pic": "fig-hostile-takeover",
+    "x": -4
+   },
+   "fixers": {
+    "name": "Fixers",
+    "type": "unit",
+    "job": "swarm",
+    "label": "Swarm",
+    "stats": [
+     [
+      "at",
+      24
+     ],
+     [
+      "hp",
+      144
+     ],
+     [
+      "sp",
+      45
+     ],
+     [
+      "mv",
+      2
+     ]
+    ],
+    "text": "Gangs up on one enemy",
+    "role": "swarm",
+    "likes": "packed",
+    "pic": "fig-fixers",
+    "x": -4
+   },
+   "concierge": {
+    "name": "Concierge",
+    "type": "unit",
+    "job": "support",
+    "label": "Support",
+    "stats": [
+     [
+      "at",
+      10
+     ],
+     [
+      "hp",
+      115
+     ],
+     [
+      "sp",
+      45
+     ],
+     [
+      "mv",
+      2
+     ]
+    ],
+    "text": "+25%{at} to neighbouring allies",
+    "role": "support",
+    "likes": "packed",
+    "pic": "fig-concierge",
+    "x": -10
+   },
+   "lawyer-up": {
+    "name": "Lawyer Up",
+    "type": "unit",
+    "job": "ranged",
+    "label": "Ranged",
+    "stats": [
+     [
+      "at",
+      20
+     ],
+     [
+      "hp",
+      107
+     ],
+     [
+      "sp",
+      30
+     ],
+     [
+      "mv",
+      1
+     ],
+     [
+      "rg",
+      2
+     ]
+    ],
+    "text": "Takes the final hit",
+    "role": "ranged-long",
+    "likes": "open",
+    "pic": "fig-lawyer-up",
+    "x": -2
+   },
+   "high-rise-lab": {
+    "name": "High Rise Lab",
+    "type": "bld",
+    "job": "lab",
+    "label": "Building",
+    "stats": [
+     [
+      "at",
+      "+2%"
+     ]
+    ],
+    "text": "+2%{at} a turn to allies in range",
+    "kind": "lab",
+    "icon": "lab",
+    "pic": "card-syndicate-lab",
+    "w": 64,
+    "x": -2,
+    "y": 6
+   },
+   "shell-company": {
+    "name": "Shell Company",
+    "type": "bld",
+    "job": "safehouse",
+    "label": "Building",
+    "stats": [
+     [
+      "hp",
+      "+2%"
+     ]
+    ],
+    "text": "+2%{hp} a turn to allies in range",
+    "kind": "safehouse",
+    "icon": "safe",
+    "pic": "card-syndicate-safehouse",
+    "w": 44,
+    "x": 5,
+    "y": 26,
+    "ns": 8.5
+   },
+   "office-front": {
+    "name": "Office Front",
+    "type": "bld",
+    "job": "garage",
+    "label": "Building",
+    "stats": [
+     [
+      "sp",
+      "+2%"
+     ]
+    ],
+    "text": "+2%{sp} a turn to allies in range",
+    "kind": "garage",
+    "icon": "garage",
+    "pic": "card-syndicate-garage",
+    "w": 41,
+    "x": 6,
+    "y": 26
+   },
+   "defence-attorney": {
+    "name": "Defence Attorney",
+    "type": "enh",
+    "job": "dig",
+    "label": "Enhance",
+    "stats": [
+     [
+      "dig",
+      "+40%"
+     ]
+    ],
+    "text": "+{v}{at}{hp} each turn it stays put, up to +100%",
+    "icon": "up",
+    "pic": "defence-attorney"
+   },
+   "billable-hours": {
+    "name": "Billable Hours",
+    "type": "enh",
+    "job": "sp",
+    "label": "Enhance",
+    "stats": [
+     [
+      "sp",
+      "+60%"
+     ]
+    ],
+    "text": "+{v}{sp}",
+    "icon": "up",
+    "pic": "billable-hours",
+    "ns": 8.5
+   },
+   "paperwork": {
+    "name": "Paperwork",
+    "type": "enh",
+    "job": "at",
+    "label": "Enhance",
+    "stats": [
+     [
+      "at",
+      "x2"
+     ]
+    ],
+    "text": "x2{at}",
+    "icon": "up",
+    "pic": "paperwork"
+   },
+   "good-address": {
+    "name": "Good Address",
+    "type": "enh",
+    "job": "hp",
+    "label": "Enhance",
+    "stats": [
+     [
+      "hp",
+      "x2"
+     ]
+    ],
+    "text": "x2{hp}",
+    "icon": "up",
+    "pic": "good-address"
+   },
+   "alarm-system": {
+    "name": "Alarm System",
+    "type": "enh",
+    "job": "rg",
+    "label": "Enhance",
+    "stats": [
+     [
+      "rg",
+      "+1"
+     ]
+    ],
+    "text": "+{v}{rg}",
+    "icon": "up",
+    "pic": "alarm-system"
+   },
+   "offshore-account": {
+    "name": "Offshore Account",
+    "type": "rare",
+    "job": "rare",
+    "label": "Rare",
+    "stats": [
+     [
+      "hp",
+      "+8%"
+     ],
+     [
+      "at",
+      "+8%"
+     ]
+    ],
+    "text": "+8%{at}{hp} per enhancement used",
+    "pic": "offshore-account",
+    "per": [
+     "card",
+     "1"
+    ]
+   },
+   "silent-partner": {
+    "name": "Silent Partner",
+    "type": "rare",
+    "job": "rare",
+    "label": "Rare",
+    "stats": [
+     [
+      "hp",
+      "+25%"
+     ],
+     [
+      "at",
+      "+25%"
+     ]
+    ],
+    "text": "+25%{at}{hp} per different enhancement used",
+    "pic": "silent-partner",
+    "per": [
+     "ic-kinds",
+     "1"
+    ],
+    "ns": 8.5
+   },
+   "hq": {
+    "name": "HQ",
+    "type": "hq",
+    "job": "hq",
+    "label": "Your base",
+    "stats": [
+     [
+      "hp",
+      1200
+     ],
+     [
+      "at",
+      70
+     ]
+    ],
+    "text": "Protect at all costs",
+    "icon": "hood",
+    "pic": "card-syndicate-hq",
+    "w": 65,
+    "x": -2,
+    "y": 1
+   }
+  }
+ }
+}
